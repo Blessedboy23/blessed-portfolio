@@ -1,0 +1,97 @@
+body {
+background-color: lightblue;
+font-family: Arial, sans-serif;
+margin: 40px;
+}
+
+h1 {
+color: darkblue;
+}
+
+h2 {
+color: darkgreen;
+}
+
+p {
+font-size: 18px;
+}
+h1 {
+text-align: center;
+}
+
+h2 {
+text-align: center;
+}
+
+p {
+text-align: center;
+}
+button {
+display: block;
+margin: 20px auto;
+padding: 10px 20px;
+background-color: darkblue;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+
+
+button:hover {
+background-color: darkgreen;
+}
+button:hover {
+background-color: darkgreen;
+}
+
+nav {
+background-color: #222;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 20px;
+font-size: 18px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: yellow;
+}
+img {
+width: 220px;
+height: 220px;
+border-radius: 50%;
+object-fit: cover;
+border: 4px solid white;
+}
+.project {
+background: white;
+padding: 20px;
+margin: 20px auto;
+width: 80%;
+border-radius: 10px;
+box-shadow: 0 2px 8px gray;
+}
+nav {
+background-color: white;
+padding: 20px;
+text-align: center;
+}
+
+nav a {
+text-decoration: none;
+color: black;
+margin: 0 15px;
+font-size: 20px;
+font-weight: bold;
+}
+
+nav a:hover {
+color: blue;
+}
